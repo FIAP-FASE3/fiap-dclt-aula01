@@ -38,13 +38,6 @@ graph LR
     D -->|fail| G
     E -->|fail| G
     G -->|alert| A
-
-
-
-
-
-
-
 ```
 
 **Ferramentas Populares:**
@@ -165,7 +158,7 @@ cd ..
 
 ### Passo 4: Sintaxe YAML Básica
 
-**YAML** = Yet Another Markup Language
+**YAML** = Yet Another Markup Language "não é uma Linguagem de Marcação"
 
 **Regras Importantes:**
 - Use **espaços** para indentação (NÃO tabs!)
@@ -190,9 +183,6 @@ graph TD
     D1 --> E[📋 steps: Passos]
     E --> E1[uses: Ação pronta]
     E --> E2[run: Comando shell]
-
-
-
 
 ```
 
@@ -511,6 +501,8 @@ jobs:
 ---
 
 ## 🔄 Parte 5: Executar e Testar o Workflow
+
+Execute pelo menos uma alteração para que ocorra/sensibilize uma indicação de alteração no git status.
 
 ### Passo 8: Commit e Push do Workflow
 
